@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-29T18:50:17Z",
+ "updated_at": "2026-11-29T19:37:52Z",
  "data": [
   {
    "id": "community",
@@ -80,6 +80,14 @@
     "status": "SUCCEEDED",
     "fired_at": "2026-11-29T18:23:56Z",
     "finished_at": "2026-11-29T18:29:33Z"
+   }
+  },
+  {
+   "id": "meeting-weekly",
+   "enabled": true,
+   "last_run": {
+    "status": "RUNNING",
+    "fired_at": "2026-11-29T19:37:52Z"
    }
   }
  ],
