@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-04T18:53:04Z",
+ "updated_at": "2026-12-04T19:11:26Z",
  "data": [
   {
    "id": "community",
@@ -41,8 +41,9 @@
    "id": "toolscout",
    "enabled": true,
    "last_run": {
-    "status": "RUNNING",
-    "fired_at": "2026-12-04T18:53:04Z"
+    "status": "SUCCEEDED",
+    "fired_at": "2026-12-04T18:53:04Z",
+    "finished_at": "2026-12-04T19:11:26Z"
    }
   },
   {
