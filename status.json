@@ -116,6 +116,11 @@
    "from": "analyst",
    "to": "distributor",
    "at": "2026-12-06T16:47:03Z"
+  },
+  {
+   "from": "scout",
+   "to": "analyst",
+   "at": "2026-12-06T18:28:14Z"
   }
  ]
 }
