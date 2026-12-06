@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-06T18:28:28Z",
+ "updated_at": "2026-12-06T18:37:38Z",
  "data": [
   {
    "id": "community",
@@ -14,9 +14,8 @@
    "id": "producer",
    "enabled": true,
    "last_run": {
-    "status": "SUCCEEDED",
-    "fired_at": "2026-11-29T20:11:24Z",
-    "finished_at": "2026-11-29T22:38:57Z"
+    "status": "RUNNING",
+    "fired_at": "2026-12-06T18:37:38Z"
    }
   },
   {
