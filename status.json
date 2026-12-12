@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T08:57:52Z",
+ "updated_at": "2026-12-12T09:00:29Z",
  "data": [
   {
    "id": "community",
@@ -32,8 +32,9 @@
    "id": "viki",
    "enabled": true,
    "last_run": {
-    "status": "RUNNING",
-    "fired_at": "2026-12-12T08:57:52Z"
+    "status": "SUCCEEDED",
+    "fired_at": "2026-12-12T08:57:52Z",
+    "finished_at": "2026-12-12T09:00:29Z"
    }
   },
   {
