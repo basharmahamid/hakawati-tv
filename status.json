@@ -1,12 +1,13 @@
 {
- "updated_at": "2026-12-16T18:50:31Z",
+ "updated_at": "2026-12-16T18:54:47Z",
  "data": [
   {
    "id": "community",
    "enabled": true,
    "last_run": {
-    "status": "RUNNING",
-    "fired_at": "2026-12-16T18:50:31Z"
+    "status": "SUCCEEDED",
+    "fired_at": "2026-12-16T18:50:31Z",
+    "finished_at": "2026-12-16T18:54:47Z"
    }
   },
   {
