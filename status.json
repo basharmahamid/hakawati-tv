@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T16:41:40Z",
+ "updated_at": "2026-12-20T16:48:04Z",
  "data": [
   {
    "id": "community",
@@ -68,8 +68,9 @@
    "id": "analyst",
    "enabled": true,
    "last_run": {
-    "status": "RUNNING",
-    "fired_at": "2026-12-20T16:41:40Z"
+    "status": "SUCCEEDED",
+    "fired_at": "2026-12-20T16:41:40Z",
+    "finished_at": "2026-12-20T16:48:04Z"
    }
   },
   {
